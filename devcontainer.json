@@ -4,6 +4,6 @@
   "features": {
     "ghcr.io/devcontainers/features/desktop-lite:1": {}
   },
-  "forwardPorts": [6080],
+  "forwardPorts": [6083],
   "hostRequirements": { "cpus": 2 }
 }
